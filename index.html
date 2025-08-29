@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="logo">
+      <img src="images/logo.jpg" alt="ProductX Logo" width="120" />
+    </div>
+    <nav id="nav">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">☰</div>
+    <button id="modeToggle">
+      <img src="images/toggle.jpg" alt="Toggle Mode" width="24" />
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>ProductX</h1>
+      <p>Revolutionize your workflow with smart automation</p>
+      <button class="cta">Get Started</button>
+    </div>
+    <img src="images/hero.jpg" alt="Hero Image" />
+  </section>
+
+  <!-- Features Section -->
+  <section id="features">
+    <h2>Features</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <img src="images/performance.jpg" alt="Fast Performance Icon" class="icon" />
+        <h3>Fast Performance</h3>
+        <p>Lightning-fast processing to save your time.</p>
+      </div>
+      <div class="feature-card">
+        <img src="images/security.jpg" alt="Secure Icon" class="icon" />
+        <h3>Secure</h3>
+        <p>Top-grade encryption to keep your data safe.</p>
+      </div>
+      <div class="feature-card">
+        <img src="images/mobile.jpg" alt="Mobile Friendly Icon" class="icon" />
+        <h3>Mobile Friendly</h3>
+        <p>Optimized for all devices and screen sizes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing">
+    <h2>Pricing Plans</h2>
+    <div class="toggle-container">
+      <label>
+        <input type="checkbox" id="pricingToggle" />
+        <span>Toggle Monthly/Yearly</span>
+      </label>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <p class="price" data-monthly="$9/mo" data-yearly="$90/yr">$9/mo</p>
+        <ul>
+          <li>1 User</li>
+          <li>Basic Support</li>
+          <li>Limited Features</li>
+        </ul>
+        <button class="cta">Choose Plan</button>
+      </div>
+      <div class="pricing-card recommended">
+        <h3>Pro</h3>
+        <p class="price" data-monthly="$29/mo" data-yearly="$290/yr">$29/mo</p>
+        <ul>
+          <li>5 Users</li>
+          <li>Priority Support</li>
+          <li>All Features</li>
+        </ul>
+        <button class="cta">Choose Plan</button>
+      </div>
+      <div class="pricing-card">
+        <h3>Enterprise</h3>
+        <p class="price" data-monthly="$99/mo" data-yearly="$990/yr">$99/mo</p>
+        <ul>
+          <li>Unlimited Users</li>
+          <li>Dedicated Support</li>
+          <li>Custom Solutions</li>
+        </ul>
+        <button class="cta">Choose Plan</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-slider">
+      <div class="testimonial">
+        <img src="images/jane.jpg" alt="Jane Doe Avatar" />
+        <p>"ProductX transformed our business. Highly recommended!"</p>
+        <h4>Jane Doe, CEO</h4>
+      </div>
+      <div class="testimonial">
+        <img src="images/john.jpg" alt="John Smith Avatar" />
+        <p>"The best investment we've made this year."</p>
+        <h4>John Smith, Developer</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact: support@productx.com</p>
+    <div class="socials">
+      <a href="#"><img src="images/twitter.jpg" alt="Twitter" width="24" /></a>
+      <a href="#"><img src="images/linkedin.jpg" alt="LinkedIn" width="24" /></a>
+      <a href="#"><img src="images/github.jpg" alt="GitHub" width="24" /></a>
+    </div>
+    <p>&copy; 2025 ProductX. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
